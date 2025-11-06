@@ -1,0 +1,14 @@
+kung.py
+
+trythis.py
+
+tsest.py
+
+.pytest_cache
+
+# Virtual environments
+venv/
+env/
+.idea/
+myenv/
+.venv/
